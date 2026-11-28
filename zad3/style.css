@@ -1,0 +1,286 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #2f3634;
+  background-color: #eceeed;
+  overflow-x: hidden;
+}
+
+.strona-cv {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.pas-boczny {
+  display: none;
+}
+
+.zawartosc-cv {
+  padding: 28px 22px 24px;
+}
+
+.naglowek-glowny {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.naglowek-glowny h1 {
+  margin: 0 0 16px 0;
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: #1f2623;
+}
+
+.podtytul {
+  margin: 0;
+  padding: 10px 0;
+  border-top: 1px solid #d4dad7;
+  border-bottom: 1px solid #d4dad7;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #4f5d57;
+}
+
+.uklad-kolumn {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.sekcja {
+  margin-bottom: 24px;
+}
+
+.sekcja:last-child {
+  margin-bottom: 0;
+}
+
+.sekcja h2 {
+  margin: 0 0 12px 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #2c3833;
+}
+
+.kolumna-prawa .sekcja {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #e1e6e3;
+}
+
+.kolumna-prawa .sekcja:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.tekst-sekcji {
+  margin: 0;
+  color: #4d5753;
+}
+
+.lista-prosta,
+.lista-umiejetnosci {
+  margin: 0;
+  padding-left: 18px;
+  color: #4d5753;
+}
+
+.lista-prosta li,
+.lista-umiejetnosci li {
+  margin-bottom: 6px;
+}
+
+.lista-prosta a {
+  color: #2f5d46;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.lista-prosta a:hover {
+  text-decoration: underline;
+}
+
+.pozycja {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 18px;
+}
+
+.pozycja:last-child {
+  margin-bottom: 0;
+}
+
+.data-pozycji {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4f5d57;
+}
+
+.opis-pozycji h3 {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #1f2623;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.miejsce {
+  margin: 2px 0 8px 0;
+  font-style: italic;
+  color: #5a6661;
+  font-size: 0.92rem;
+}
+
+.kwestia {
+  margin: 6px 0 4px 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #3a4540;
+}
+
+.opis-pozycji ul {
+  margin: 0;
+  padding-left: 18px;
+  color: #4d5753;
+}
+
+.opis-pozycji li {
+  margin-bottom: 5px;
+}
+
+.ukryte {
+  display: none;
+}
+
+.naglowek-z-akcja {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.naglowek-z-akcja h2 {
+  margin-bottom: 0;
+}
+
+.przycisk-akcji {
+  background-color: #ffffff;
+  color: #2f5d46;
+  border: 1px solid #2f5d46;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.przycisk-akcji:hover {
+  background-color: #2f5d46;
+  color: #ffffff;
+}
+
+.panel-filtrow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.przycisk-filtr {
+  background-color: #f3f6f4;
+  color: #2f3634;
+  border: 1px solid #cfd8d3;
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.przycisk-filtr:hover {
+  border-color: #2f5d46;
+}
+
+.przycisk-filtr.aktywny {
+  background-color: #2f5d46;
+  color: #ffffff;
+  border-color: #2f5d46;
+}
+
+.stopka-cv {
+  margin-top: 32px;
+  padding-top: 14px;
+  text-align: center;
+  font-size: 0.78rem;
+  color: #7c8782;
+}
+
+.stopka-cv p {
+  margin: 0;
+}
+
+@media (min-width: 780px) {
+  body {
+    padding: 32px 20px;
+  }
+
+  .strona-cv {
+    grid-template-columns: 76px 1fr;
+  }
+
+  .pas-boczny {
+    display: block;
+    background-color: #2f4538;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(163, 196, 173, 0.28) 0 38%, transparent 40%),
+      radial-gradient(circle at 75% 55%, rgba(118, 158, 132, 0.25) 0 42%, transparent 44%),
+      repeating-linear-gradient(
+        155deg,
+        rgba(255, 255, 255, 0.04) 0px,
+        rgba(255, 255, 255, 0.04) 6px,
+        transparent 6px,
+        transparent 18px
+      );
+  }
+
+  .zawartosc-cv {
+    padding: 36px 40px 28px;
+  }
+
+  .uklad-kolumn {
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: 36px;
+  }
+
+  .pozycja {
+    flex-direction: row;
+    gap: 18px;
+  }
+
+  .data-pozycji {
+    flex: 0 0 92px;
+    padding-top: 2px;
+  }
+}
