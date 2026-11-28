@@ -1,0 +1,80 @@
+{
+  "doswiadczenie": [
+    {
+      "okres": "2025",
+      "tytul": "Praktyka IT ze studiów",
+      "miejsce": "Powiatowy Urząd Pracy",
+      "etykietaListy": "Obowiązki:",
+      "punkty": [
+        "Wsparcie bieżące i zapoznanie z pracą działu IT",
+        "Pomoc w obsłudze sprzętu oraz podstawowych zgłoszeń"
+      ]
+    },
+    {
+      "okres": "2026",
+      "tytul": "Projekt na studiach",
+      "miejsce": "Akademia Finansów i Biznesu Filia w Olsztynie",
+      "etykietaListy": "Zakres prac:",
+      "punkty": [
+        "Stworzenie strony internetowej w ramach zajęć uczelnianych",
+        "Przygotowanie struktury dokumentu HTML oraz podstawowych stylów"
+      ]
+    }
+  ],
+  "wyksztalcenie": [
+    {
+      "okres": "2024 – obecnie",
+      "tytul": "Informatyka (studia inżynierskie)",
+      "miejsce": "Akademia Finansów i Biznesu Filia w Olsztynie",
+      "etykietaListy": "",
+      "punkty": []
+    },
+    {
+      "okres": "2019 – 2024",
+      "tytul": "Liceum Ogólnokształcące",
+      "miejsce": "Wykształcenie średnie",
+      "etykietaListy": "",
+      "punkty": []
+    }
+  ],
+  "kontakt": [
+    {
+      "tekstPrzed": "GitHub: ",
+      "linkTekst": "github.com/VistulaMarekJ",
+      "linkUrl": "https://github.com/VistulaMarekJ"
+    },
+    {
+      "tekstPrzed": "Lokalizacja: woj. warmińsko-mazurskie",
+      "linkTekst": "",
+      "linkUrl": ""
+    },
+    {
+      "tekstPrzed": "Status: student II roku informatyki",
+      "linkTekst": "",
+      "linkUrl": ""
+    }
+  ],
+  "umiejetnosci": [
+    {
+      "kategoria": "techniczne",
+      "nazwa": "HTML - znajomość struktury semantycznej"
+    },
+    {
+      "kategoria": "techniczne",
+      "nazwa": "Git oraz GitHub - podstawowa obsługa repozytoriów"
+    },
+    {
+      "kategoria": "miekkie",
+      "nazwa": "Szybkie przyswajanie nowej wiedzy"
+    },
+    {
+      "kategoria": "miekkie",
+      "nazwa": "Praca w zespole"
+    },
+    {
+      "kategoria": "miekkie",
+      "nazwa": "Rozwiązywanie problemów i rzetelność"
+    }
+  ],
+  "zainteresowania": "W wolnym czasie interesuję się nowymi technologiami, tworzeniem stron internetowych oraz poszerzaniem praktycznej wiedzy z zakresu informatyki."
+}

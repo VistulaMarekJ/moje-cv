@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marek Jaszewski — CV</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="strona-cv">
+    <div class="pas-boczny" aria-hidden="true"></div>
+
+    <div class="zawartosc-cv">
+      <header class="naglowek-glowny">
+        <h1>Marek Jaszewski</h1>
+        <p class="podtytul">Student Informatyki</p>
+      </header>
+
+      <div id="status-danych" class="status-danych" role="status" aria-live="polite">
+        Ładowanie danych CV...
+      </div>
+
+      <div id="cv-dane" class="uklad-kolumn ukryte">
+        <main class="kolumna-lewa">
+          <section class="sekcja">
+            <h2>Podsumowanie</h2>
+            <p class="tekst-sekcji">
+              Student drugiego roku informatyki z zapałem do nauki nowych technologii i programowania.
+              Szybko przyswajam wiedzę, dobrze odnajduję się w pracy zespołowej i szukam możliwości
+              zdobycia pierwszego doświadczenia w branży IT.
+            </p>
+          </section>
+
+          <section class="sekcja">
+            <h2>Doświadczenie</h2>
+            <div id="lista-doswiadczenie"></div>
+          </section>
+
+          <section class="sekcja">
+            <h2>Wykształcenie</h2>
+            <div id="lista-wyksztalcenie"></div>
+          </section>
+        </main>
+
+        <aside class="kolumna-prawa">
+          <section class="sekcja">
+            <h2>Kontakt</h2>
+            <ul id="lista-kontakt" class="lista-prosta"></ul>
+          </section>
+
+          <section class="sekcja">
+            <h2>Umiejętności</h2>
+            <div class="panel-filtrow" role="group" aria-label="Filtr umiejętności">
+              <button type="button" class="przycisk-filtr aktywny" data-filtr="wszystkie">Wszystkie</button>
+              <button type="button" class="przycisk-filtr" data-filtr="techniczne">Techniczne</button>
+              <button type="button" class="przycisk-filtr" data-filtr="miekkie">Miękkie</button>
+            </div>
+
+            <ul id="lista-umiejetnosci" class="lista-umiejetnosci"></ul>
+          </section>
+
+          <section class="sekcja">
+            <div class="naglowek-z-akcja">
+              <h2>Zainteresowania</h2>
+              <button type="button" id="przelacz-zainteresowania" class="przycisk-akcji" aria-expanded="true">
+                Ukryj
+              </button>
+            </div>
+            <div id="tresc-zainteresowania">
+              <p id="opis-zainteresowania" class="tekst-sekcji"></p>
+            </div>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="stopka-cv">
+        <p>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu prowadzenia rekrutacji.</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
